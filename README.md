@@ -16,6 +16,9 @@ Painel de página única que acompanha a posição da BYD no Brasil: o mercado a
 | 主要競品 Top 10 | Top 10 rivais | 上牌量前十名品牌，點選比較市佔 |
 | 中國品牌 | Marcas chinesas | 已有本地產能 / 已正式營運 / 已確認進入 |
 | 法規與關稅 | Regras & tarifas | Gecex-Camex 關稅階梯、法規條目 |
+| 當月銷售政策 | Políticas comerciais | 各廠讓利機制、品牌條件、解讀 |
+| 2026 上市車型 | Lançamentos 2026 | 依季別排列的上市時程與車型剪影 |
+| 2022–2027 全景 | Panorama 2022–2027 | 外部報告的五年期分析：車險與 TCO、充電消防法規（SAVE）、殘值與信貸、2027 展望，附本站查證 |
 
 ## 語言 / Idiomas
 
@@ -28,6 +31,8 @@ Painel de página única que acompanha a posição da BYD no Brasil: o mercado a
 | PT-BR | 完整 | 人工撰寫，`欄位_pt` |
 | EN | 部分 | 僅標題與摘要有 `欄位_en`，其餘回退繁中 |
 | 日本語 | 僅介面 | 內文回退繁中 |
+
+「2022–2027 全景」分頁僅有繁中與 PT-BR 內文；EN 與日本語回退繁中。该分頁的 `欄位_pt` 覆寫涵蓋表格的 `head` 與 `rows`。
 
 ### 繁→簡轉換機制
 
@@ -69,6 +74,9 @@ Interface em cinco idiomas. Conteúdo completo em chinês tradicional, chinês s
 - `BRANDS` — 前十大品牌
 - `CHINA` — 中國品牌
 - `REGDATA` — 法規與關稅
+- `PROMO` — 當月銷售政策
+- `LAUNCHES` — 2026 上市車型
+- `PANO` — 2022–2027 全景（來源為使用者提供的外部報告，非本站蒐集；`check` 欄位是本站對該報告八項主張的查證結果）
 
 新增語系：在 `UI` 加入該語系的鍵值，並在資料物件加上 `欄位_語系` 覆寫（例如 `headline_pt`）。未提供覆寫時自動回退到繁體中文。
 
